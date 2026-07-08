@@ -1,6 +1,6 @@
 # A1c-Manager
 
-FROM: exerpt of letter sent to LifeLabs, a Johnson & Johnson Co,, June 2004
+FROM: exerpt of letter sent to LifeLabs, a Johnson & Johnson Co., June 2004
 
 
 My solution would provide at each measurement point a prediction of glucose levels at the next measurement point and simultaneously allow the patient to see the effects of CHO and exercise.  These novel algorithms might best be included in their blood glucose meters.  The patient’s interaction with them would be simple, mainly intuitive yet giving them crucial decision support.  Such decision support is generally not available though clinically believed to be more necessary today then previously.  The first generation decision support feature I am proposing could be applicable to any dosing regimen.  Future generations would incorporate other features as well as improvements resulting from the review of countless future clinical experiences.
